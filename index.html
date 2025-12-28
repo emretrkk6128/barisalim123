@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Barışalım mı?</title>
+<style>
+body{
+background:linear-gradient(135deg,#1e3c72,#2a5298);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:Arial;
+}
+.box{
+background:white;
+padding:25px;
+border-radius:15px;
+text-align:center;
+width:300px;
+}
+.buttons{
+position:relative;
+height:60px;
+margin-top:15px;
+}
+button{
+padding:10px 20px;
+border:none;
+border-radius:8px;
+font-size:16px;
+position:absolute;
+}
+#yes{background:#2ecc71;left:40px;}
+#no{background:#e74c3c;right:40px;}
+</style>
+</head>
+<body>
+
+<div class="box">
+<h3>Seni üzdüğüm için özür dilerim 💙<br>Barışalım mı?</h3>
+<div class="buttons">
+<button id="yes">Evet</button>
+<button id="no">Hayır</button>
+</div>
+<p id="msg"></p>
+</div>
+
+<script>
+const no=document.getElementById("no");
+const yes=document.getElementById("yes");
+const msg=document.getElementById("msg");
+
+no.onmouseover=()=>{
+no.style.left=Math.random()*200+"px";
+no.style.top=Math.random()*40+"px";
+}
+yes.onclick=()=>{
+msg.innerHTML="❤️ Barıştık ❤️";
+}
+</script>
+
+</body>
+</html>
